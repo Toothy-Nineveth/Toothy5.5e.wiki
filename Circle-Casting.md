@@ -1,4 +1,4 @@
-# Circle Casting (2024A)
+# Circle Casting (D&D 2025 ASRD)
 
 Millennia ago, elf mages researching alternative magical traditions developed a technique by which many spellcasters working together could cast spells beyond the limit of any individual. This technique became known as circle magic, and although it was initially developed by elves, spellcasters in Thay and Rashemen reinvented the technique, and from there it quickly spread to other realms in Faerûn.
 
