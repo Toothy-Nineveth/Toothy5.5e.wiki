@@ -3,11 +3,11 @@
 ---
 
 ## 📑 Table of Contents
-- [Quick Notes & Conventions](#quick-notes--conventions)
-- [Standard Conditions](#standard-conditions)
-- [Movement & Positioning](#movement--positioning)
-- [Environmental & Elemental](environmental--elemental)
-- [Special & Tactical Statuses](special--tactical-statuses)
+- [Quick Notes & Conventions](##quick-notes--conventions)
+- [Standard Conditions](##standard-conditions)
+- [Movement & Positioning](##movement--positioning)
+- [Environmental & Elemental](##environmental--elemental)
+- [Special & Tactical Statuses](##special--tactical-statuses)
 
 ---
 
