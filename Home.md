@@ -4,7 +4,7 @@ So ya'll stop asking me.
 ## 📖 Core Rule Systems
 
 - [Circle Casting](Circle-Casting)
-- [Press-Turn Combat System](Press-Turn-Combat)
+- [Pass-Turn Combat System](Press-Turn-Combat)
 - [Conditions & Status Effects](Conditions)
 
 
