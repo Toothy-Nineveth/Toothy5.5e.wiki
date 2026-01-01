@@ -80,6 +80,7 @@
 | **Arcane Acuity** | The creature’s magical focus intensifies, granting +1 to spell attack rolls and spell save DCs per turn, stacking up to +10. Taking damage reduces stacks by 2. |
 | **Arcane Charge** | The creature’s spells are empowered against threatened targets, dealing +2 bonus spell damage. |
 | **Arcane Hunger** | Unstable magic ravages the body. The creature has Disadvantage on Constitution saves, and all damage it takes is doubled. |
+| **Arcane Synergy** | Weapon attacks deal additional damage equal to affected entity's Spell Casting Ability Modifier |
 | **Bloodless** | Severe blood loss weakens the creature, imposing a −1 penalty to all rolls and checks until recovery. |
 
 
