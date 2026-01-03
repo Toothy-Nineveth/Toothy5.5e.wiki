@@ -45,6 +45,7 @@
 | Condition | Full Effect Description | Fix / Recovery / Synergy |
 | :--- | :--- | :--- |
 | **Prone** | The creature is knocked to the ground. The creature is denied an Action, Bonus Action, and Reaction. Its only movement option is to crawl at half speed. Melee attacks against the creature have Advantage, while ranged attacks against it have Disadvantage. | The creature stands up at the start of their next turn. **Weak:** Bludgeoning damage |
+| **Dazed** | Has Disadvantage on Wisdom Saving throw Saving throws, can't take Reactions, and loses the Dexterity bonus to their Armour Class. |
 | **Restrained** | The creature’s speed becomes 0, and it cannot benefit from bonuses to speed. Attack rolls against the creature have Advantage, and the creature’s own attack rolls have Disadvantage. | Help Action, breaking restraints, *Freedom of Movement* |
 | **Grappled** | The creature’s speed becomes 0 while grappled. The condition ends if the grappler is incapacitated or if the creature escapes using an Action on their turn. | Athletics or Acrobatics to escape. **Weak:** Piercing damage |
 | **Stunned** | The creature is incapacitated, cannot move, and can speak only falteringly. It automatically fails Strength and Dexterity saving throws, and attack rolls against it have Advantage. | *Greater Restoration*, powerful disruption |
