@@ -24,6 +24,7 @@
 | **Talos**     | Tempest        | Destruction       | Active     |
 | **Tempus**    | War            | Survival          | Active     |
 | **Tyr**       | Order          | War               | Half-Dead  |
+| **Torm**      | Order          | War               | Inactive   |
 | **Helm**      | Order          | War               | Inactive   |
 | **Kelemvor**  | Fate           | Grave             | Active     |
 | **Moradin**   | Forge          | Order             | Active     |
