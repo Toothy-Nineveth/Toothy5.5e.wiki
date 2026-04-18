@@ -53,13 +53,12 @@ Range = round(3 + 15 * ((0.2 * Strength^2 - Weight) / (2 * Weight)))
 ----
 
 === Notes & Interactions ===
-Throw is a distinct action type and does '''not''' count as a standard "weapon attack." It does not trigger most "on-hit" passives, innate extra damage (e.g., Radiant), coatings, or dips.
+Throw is a distinct action type and does '''not''' count as a standard "weapon attack." It does not trigger most "on-hit" passives, innate extra damage (e.g., Radiant), coatings, or dips. Thus, cannot trigger most "when hit" effects.
 
-==== Coded Interactions ====
+==== Interactions ====
 * '''Slinging Shoes:''' +2d4 Psychic damage.
 * '''Nyrulna:''' +3d4 Thunder damage in a 6 m (20 ft) blast.
 * '''Lightning Jabber:''' +1d4 Lightning damage.
-* '''Boo:''' Can Blind (DC 15 Dex save) when thrown by Minsc.
 * '''Dwarven Thrower:''' +1d8 Bludgeoning (2d8 vs Large or larger) when thrown by a dwarf.
 * '''Hunter's Mark:''' +1d6 Weapon damage.
 * '''Elemental Cleaver:''' +1d6 elemental damage.
@@ -68,7 +67,11 @@ Throw is a distinct action type and does '''not''' count as a standard "weapon a
 
 === Mechanics ===
 * '''Max Throw Weight:''' 0.2 * Strength^2 (kg).
+* '''Smaal Humanoids:''' Requires '''24 Strength''' to throw (75 kg).
 * '''Medium Humanoids:''' Requires '''20 Strength''' to throw (75 kg).
+* '''Large Humanoids:''' Requires '''16 Strength''' to throw (75 kg).
+* '''Gargantuan Humanoids:''' Requires '''12 Strength''' to throw (75 kg).
 * '''Action Economy:''' Triggers '''Extra Attack'''.
+* '''Action Economy:''' '''Extra Attack''' must also be a throw.
 * '''Tavern Brawler:''' Significantly improves damage and accuracy.
-* '''Bound Weapons:''' Return to wielder and automatically equip from inventory without using an action.
+* '''Bound Weapons:''' Return to wielder and automatically equip from inventory without using an action. (Such as a Bhaalspawn's Bloodthirst or a Warlock's Pactbound Weapon, any blood weapons from Curse of Strahd also apply, or Morgul-knifes if the user is a Jergalite.)
