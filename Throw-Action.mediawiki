@@ -1,0 +1,70 @@
+\== Throw ==
+
+'''Throw''' is a common Action that allows the user to throw weapons, consumables, environmental objects, and even other creatures.
+
+\=== Description ===
+Throw a character or item from the world or your inventory. Your '''Strength''' affects how much weight you can throw. Heavier items deal more damage. The damage of weapons with the '''Thrown''' property is the same as the weapon's melee damage.
+
+\=== Properties ===
+
+  * '''Cost:''' Bonus Action
+  * '''Damage:''' Normal weapon damage
+  * '''Details:'''
+    \*\* Attack Roll
+    \*\* '''Range:''' 3–18 m (10–60 ft)
+    \*\* '''AoE:''' 5 ft Radius (Picking up objects)
+    \*\* '''Condition:''' Prone
+
+-----
+
+\=== Damage Mechanics ===
+For weapons with the '''Thrown''' property, the damage and damage type are identical to the weapon's melee stats. For other objects and creatures, damage is determined by weight:
+
+{| class="wikitable"
+\! Weight Class \!\! Weight Limit \!\! Damage
+|-
+| '''Light''' || Under 10 kg (20 lb) || 1d4 Bludgeoning
+|-
+| '''Medium''' || 10 kg – 50 kg (20 lb – 100 lb) || 1d6 Bludgeoning
+|-
+| '''Heavy''' || Over 50 kg (100 lb) || 2d8 Bludgeoning
+|}
+
+-----
+
+\=== Weight & Impact Effects ===
+
+  * '''Knockback:''' If the thrown object is over half the target's weight, the target is knocked back 2 m (7 ft).
+  * '''Prone (No Save):''' If the thrown object is heavier than the target, the target becomes '''Prone'''.
+  * '''Creature Throws:''' A thrown creature always lands Prone. Requires a successful '''Athletics''' check (same DC as Shove).
+  * '''Falling Damage:''' Thrown objects/creatures take falling damage and can inflict crushing damage if thrown from sufficient height.
+
+\=== Range Formula ===
+\<math\>\\text{Range} = \\text{round} \\left( 3 + 15 \\times \\frac{0.2 \\times \\text{Strength}^2 - \\text{Weight}}{2 \\times \\text{Weight}} \\right)\</math\>
+
+\<blockquote\>'''Limits:''' The result is capped at a minimum of '''3 meters''' and a maximum of '''18 meters'''.\</blockquote\>
+
+-----
+
+\=== Notes & Interactions ===
+Throw is a distinct action type and does '''not''' count as a standard "weapon attack." It does not trigger most "on-hit" passives, innate extra damage (e.g., Radiant), coatings, or dips.
+
+\==== Coded Interactions ====
+
+  * '''Slinging Shoes:''' +2d4 Psychic damage.
+  * '''Nyrulna:''' +3d4 Thunder damage in a 6 m (20 ft) blast.
+  * '''Lightning Jabber:''' +1d4 Lightning damage.
+  * '''Boo:''' Can Blind (DC 15 Dex save) when thrown by Minsc.
+  * '''Dwarven Thrower:''' +1d8 Bludgeoning (2d8 vs Large or larger) when thrown by a dwarf.
+  * '''Hunter's Mark:''' +1d6 Weapon damage.
+  * '''Elemental Cleaver:''' +1d6 elemental damage.
+  * '''Gear:''' ''Ring of Flinging'' and ''Gloves of Uninhibited Kushigo'' add 1d4 damage.
+  * '''Global Boosts:''' Rage, Caustic Band, and Helldusk Gloves apply if they do not specify "melee" or "weapon attack rolls."
+
+\=== Mechanics ===
+
+  * '''Max Throw Weight:''' \<math\>0.2 \\times \\text{Strength}^2 \\text{ (kg)}\</math\>
+  * '''Medium Humanoids:''' Requires '''20 Strength''' to throw (75 kg).
+  * '''Action Economy:''' Triggers '''Extra Attack'''.
+  * '''Tavern Brawler:''' Significantly improves damage and accuracy.
+  * '''Bound Weapons:''' Return to wielder and automatically equip from inventory without using an action.
