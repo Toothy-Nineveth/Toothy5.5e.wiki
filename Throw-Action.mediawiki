@@ -67,7 +67,7 @@ Throw is a distinct action type and does '''not''' count as a standard "weapon a
 
 === Mechanics ===
 * '''Max Throw Weight:''' 0.2 * Strength^2 (kg).
-* '''Smaal Humanoids:''' Requires '''24 Strength''' to throw (75 kg).
+* '''Small Humanoids:''' Requires '''24 Strength''' to throw (75 kg).
 * '''Medium Humanoids:''' Requires '''20 Strength''' to throw (75 kg).
 * '''Large Humanoids:''' Requires '''16 Strength''' to throw (75 kg).
 * '''Gargantuan Humanoids:''' Requires '''12 Strength''' to throw (75 kg).
