@@ -23,6 +23,7 @@
 | **Silvanus**  | Nature         | Tempest           | Active     |
 | **Talos**     | Tempest        | Destruction       | Active     |
 | **Tempus**    | War            | Survival          | Active     |
+| **Red Knight** | War            | Order             | Active       |
 | **Tyr**       | Order          | War               | Half-Dead  |
 | **Torm**      | Order          | War               | Inactive   |
 | **Helm**      | Order          | War               | Inactive   |
@@ -61,5 +62,4 @@
 | **Talona**     | Death          | Nature            | Active       |
 | **Garagos**    | War            | Survival          | Active       |
 | **Uthgar**     | Survival       | War               | Exarch-level |
-| **Red Knight** | War            | Order             | Active       |
 | **Velsharoon** | Death          | Arcana            | Active       |
